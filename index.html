@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REURB em vídeo · QGIS aplicado à regularização fundiária</title>
+<meta name="description" content="Vídeos curtos sobre REURB e QGIS: a Novela das Frutas e a série explicada em 60 segundos.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<style>
+:root{--bg:#f3f5f2;--card:#fbfcfa;--ink:#18231f;--soft:#4c5a54;--rule:#c9d3cc;--river:#1d5c55;--accent:#d9661c}
+@media (prefers-color-scheme:dark){:root{--bg:#111816;--card:#151e1b;--ink:#e3ebe6;--soft:#9fb0a8;--rule:#2c3a35;--river:#6cc0b2;--accent:#f08a45}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+header{padding:40px 0 20px}
+h1,h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(2.2rem,6vw,3.6rem)}
+h2{font-size:1.6rem;margin:34px 0 12px;color:var(--river)}
+p{max-width:68ch;margin:8px 0}
+.eyebrow{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--rule);display:flex;flex-direction:column}
+video{width:100%;aspect-ratio:9/16;background:#000;display:block}
+.card div{padding:12px 14px 14px}
+.card h3{margin:0 0 4px;font-size:1.05rem}
+.card p{font-size:.9rem;color:var(--soft);margin:0}
+.dur{font-size:.75rem;color:var(--soft);font-family:ui-monospace,monospace}
+footer{padding:40px 0;color:var(--soft);font-size:.85rem;border-top:1px solid var(--rule);margin-top:40px}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <span class="eyebrow">Benjamin Constant (AM) · REURB com QGIS</span>
+  <h1>REURB em vídeo</h1>
+  <p>Vídeos curtos que explicam a Regularização Fundiária Urbana (Lei 13.465/2017) e como o QGIS entra no trabalho: do levantamento com GNSS e drone até a planta e o memorial de cada lote.</p>
+</header>
+<main class="wrap">
+  <h2>Novela das Frutas</h2>
+  <div class="grid">
+    <article class="card">
+      <video controls preload="none" playsinline poster="capas/novela-frutas-cap1.jpg" src="videos/novela-frutas-cap1.mp4"></video>
+      <div><h3>Cap. 1: O Lote</h3><p>Dona Cupuaçu mora há 22 anos sem papel, Seu Tucumã jura que a cerca invadiu, e a Ana Açaí chega para medir.</p><span class="dur">1 min 06 s</span></div>
+    </article>
+  </div>
+
+  <h2>REURB explicada em 60 segundos</h2>
+  <div class="grid">
+    <article class="card"><video controls preload="none" playsinline poster="capas/reurb-dia1-60s.jpg" src="videos/reurb-dia1-60s.mp4"></video>
+      <div><h3>Dia 1 · A lei, as coordenadas e o QGIS</h3><p>O que é REURB, por que o erro máximo é de 8 cm e por que tudo vai em SIRGAS 2000.</p><span class="dur">1 min 06 s</span></div></article>
+    <article class="card"><video controls preload="none" playsinline poster="capas/reurb-dia2-60s.jpg" src="videos/reurb-dia2-60s.mp4"></video>
+      <div><h3>Dia 2 · Do GNSS ao polígono</h3><p>Como os pontos medidos em campo viram lotes no QGIS.</p><span class="dur">1 min 10 s</span></div></article>
+    <article class="card"><video controls preload="none" playsinline poster="capas/reurb-dia3-60s.jpg" src="videos/reurb-dia3-60s.mp4"></video>
+      <div><h3>Dia 3 · Ortomosaico e topologia</h3><p>Vetorizar sobre a imagem do drone sem deixar sobra nem vão entre lotes.</p><span class="dur">1 min 08 s</span></div></article>
+    <article class="card"><video controls preload="none" playsinline poster="capas/reurb-dia4-60s.jpg" src="videos/reurb-dia4-60s.mp4"></video>
+      <div><h3>Dia 4 · Precisão e confrontantes</h3><p>Checagem dos 8 cm, vértices, lados e vizinhos de cada lote.</p><span class="dur">1 min 09 s</span></div></article>
+    <article class="card"><video controls preload="none" playsinline poster="capas/reurb-dia5-60s.jpg" src="videos/reurb-dia5-60s.mp4"></video>
+      <div><h3>Dia 5 · Planta e memorial</h3><p>A planta de cada lote, o memorial descritivo e a entrega.</p><span class="dur">1 min 09 s</span></div></article>
+  </div>
+
+  <h2>Testes de estilo</h2>
+  <p>A mesma cena da aula do Dia 1 em três estilos visuais, para escolher o visual dos próximos vídeos.</p>
+  <div class="grid">
+    <article class="card"><video controls preload="none" playsinline poster="capas/estilo-fotorrealista.jpg" src="videos/estilo-fotorrealista.mp4"></video>
+      <div><h3>Fotorrealista</h3><span class="dur">5 s</span></div></article>
+    <article class="card"><video controls preload="none" playsinline poster="capas/estilo-3d-animacao.jpg" src="videos/estilo-3d-animacao.mp4"></video>
+      <div><h3>Animação 3D</h3><span class="dur">5 s</span></div></article>
+    <article class="card"><video controls preload="none" playsinline poster="capas/estilo-massinha.jpg" src="videos/estilo-massinha.mp4"></video>
+      <div><h3>Massinha (stop motion)</h3><span class="dur">5 s</span></div></article>
+  </div>
+</main>
+<footer class="wrap">Personagens e situações dos vídeos são fictícios. Leis citadas: Lei 13.465/2017 e Decreto 9.310/2018.</footer>
+</body>
+</html>
